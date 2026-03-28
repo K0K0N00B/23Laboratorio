@@ -1,0 +1,15 @@
+C:\Users\Marco\Documents\Github\23\23\bin\Debug\net10.0\23.exe
+C:\Users\Marco\Documents\Github\23\23\bin\Debug\net10.0\23.deps.json
+C:\Users\Marco\Documents\Github\23\23\bin\Debug\net10.0\23.runtimeconfig.json
+C:\Users\Marco\Documents\Github\23\23\bin\Debug\net10.0\23.dll
+C:\Users\Marco\Documents\Github\23\23\bin\Debug\net10.0\23.pdb
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\23.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\23.AssemblyInfoInputs.cache
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\23.AssemblyInfo.cs
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\23.csproj.CoreCompileInputs.cache
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\23.sourcelink.json
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\23.dll
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\refint\23.dll
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\23.pdb
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\23.genruntimeconfig.cache
+C:\Users\Marco\Documents\Github\23\23\obj\Debug\net10.0\ref\23.dll
